@@ -1,0 +1,106 @@
+SECTION,CONTENT
+CAPTION,"UNITED STATES DISTRICT COURT
+[SOUTHERN/EASTERN] DISTRICT OF NEW YORK
+
+[PLAINTIFF NAME],
+Plaintiff,
+
+v.                                          Case No. [__-cv-____]
+
+[DEFENDANT NAME(S)],
+Defendants.
+
+ANSWER AND AFFIRMATIVE DEFENSES"
+PRELIMINARY STATEMENT,"Defendants [NAME(S)], by and through undersigned counsel, hereby answer the Complaint filed by Plaintiff as follows:"
+ANSWER TO JURISDICTIONAL ALLEGATIONS,"ANSWER TO COMPLAINT
+
+1. [Admit/Deny/Lack sufficient knowledge to admit or deny] the allegations contained in Paragraph 1 of the Complaint.
+
+2. [Admit/Deny/Lack sufficient knowledge] the allegations in Paragraph 2.
+
+3. [Admit/Deny/Lack sufficient knowledge] the allegations in Paragraph 3.
+
+[CONTINUE FOR EACH NUMBERED PARAGRAPH OF THE COMPLAINT]"
+GENERAL DENIAL,"Defendants deny each and every allegation contained in the Complaint not specifically admitted herein."
+AFFIRMATIVE DEFENSES INTRO,"AFFIRMATIVE DEFENSES
+
+Defendants, without assuming the burden of proof and without admitting any liability whatsoever, assert the following affirmative defenses:"
+DEFENSE 1 - FAILURE TO STATE CLAIM,"FIRST AFFIRMATIVE DEFENSE
+(Failure to State a Claim)
+
+The Complaint fails to state a claim upon which relief can be granted."
+DEFENSE 2 - STATUTE OF LIMITATIONS,"SECOND AFFIRMATIVE DEFENSE
+(Statute of Limitations)
+
+Plaintiff's claims are barred, in whole or in part, by applicable statutes of limitations, including but not limited to [SPECIFY: Title VII's 90-day requirement following receipt of right-to-sue letter; state law limitations periods]."
+DEFENSE 3 - FAILURE TO EXHAUST,"THIRD AFFIRMATIVE DEFENSE
+(Failure to Exhaust Administrative Remedies)
+
+Plaintiff failed to exhaust [his/her/their] administrative remedies as required by law, including failure to [timely file with the EEOC/properly raise claims in the administrative charge/obtain a proper right-to-sue letter]."
+DEFENSE 4 - LEGITIMATE NON-DISCRIMINATORY REASON,"FOURTH AFFIRMATIVE DEFENSE
+(Legitimate, Non-Discriminatory Reason)
+
+To the extent Defendants took any adverse employment action against Plaintiff, such action was taken for legitimate, non-discriminatory, non-retaliatory business reasons, including but not limited to [poor performance/violation of company policy/business restructuring/economic necessity]."
+DEFENSE 5 - LACK OF CAUSAL CONNECTION,"FIFTH AFFIRMATIVE DEFENSE
+(Lack of Causal Connection)
+
+There is no causal connection between any protected activity or protected characteristic and any employment action taken by Defendants."
+DEFENSE 6 - FARAGHER-ELLERTH,"SIXTH AFFIRMATIVE DEFENSE
+(Faragher-Ellerth Defense to Hostile Work Environment)
+
+To the extent Plaintiff alleges hostile work environment harassment, Defendants assert the affirmative defense set forth in Burlington Industries, Inc. v. Ellerth, 524 U.S. 742 (1998) and Faragher v. City of Boca Raton, 524 U.S. 775 (1998), specifically that:
+
+a) Defendants exercised reasonable care to prevent and correct promptly any harassing behavior through comprehensive anti-harassment policies, training, and complaint procedures; and
+
+b) Plaintiff unreasonably failed to take advantage of preventive or corrective opportunities provided by Defendants, including [failure to report harassment through available channels/failure to utilize complaint procedures set forth in employee handbook]."
+DEFENSE 7 - AFTER-ACQUIRED EVIDENCE,"SEVENTH AFFIRMATIVE DEFENSE
+(After-Acquired Evidence)
+
+Defendants would have taken the same employment action against Plaintiff based on after-acquired evidence of [misconduct/misrepresentation/policy violations] that Plaintiff engaged in during [his/her/their] employment, which evidence was discovered after [termination/the adverse action]."
+DEFENSE 8 - SAME DECISION,"EIGHTH AFFIRMATIVE DEFENSE
+(Same-Decision Defense)
+
+Defendants would have made the same employment decision(s) regarding Plaintiff absent any consideration of [protected characteristic/protected activity]."
+DEFENSE 9 - CONTRIBUTORY NEGLIGENCE,"NINTH AFFIRMATIVE DEFENSE
+(Comparative/Contributory Negligence)
+
+To the extent permitted by law, any damages claimed by Plaintiff were caused in whole or in part by Plaintiff's own negligence, acts, or omissions."
+DEFENSE 10 - MITIGATION,"TENTH AFFIRMATIVE DEFENSE
+(Failure to Mitigate Damages)
+
+Plaintiff has failed to mitigate [his/her/their] damages as required by law, including [failure to seek comparable employment/rejection of reasonable job offers/failure to accept reinstatement]."
+DEFENSE 11 - BFOQ,"ELEVENTH AFFIRMATIVE DEFENSE
+(Bona Fide Occupational Qualification)
+
+[IF APPLICABLE] To the extent Plaintiff alleges disparate treatment based on [sex/religion/national origin], such treatment was based on a bona fide occupational qualification reasonably necessary to the normal operation of Defendants' business."
+DEFENSE 12 - GOOD FAITH,"TWELFTH AFFIRMATIVE DEFENSE
+(Good Faith - FLSA Claims Only)
+
+[IF WAGE AND HOUR CLAIMS] Defendants acted in good faith and had reasonable grounds to believe their actions complied with the Fair Labor Standards Act, thereby precluding any award of liquidated damages."
+DEFENSE 13 - BUSINESS NECESSITY,"THIRTEENTH AFFIRMATIVE DEFENSE
+(Business Necessity/Job Relatedness)
+
+[IF DISPARATE IMPACT CLAIMS] Any challenged employment practice is job-related and consistent with business necessity and/or required by business necessity."
+RESERVATION,"Defendants reserve the right to amend this Answer to assert additional affirmative defenses as may be revealed through discovery."
+PRAYER FOR RELIEF,"WHEREFORE, Defendants respectfully request that this Court:
+
+A. Dismiss the Complaint in its entirety with prejudice;
+
+B. Enter judgment in favor of Defendants and against Plaintiff on all claims;
+
+C. Award Defendants their costs and attorneys' fees to the extent permitted by law;
+
+D. Grant such other and further relief as the Court deems just and proper."
+SIGNATURE BLOCK,"Dated: [CITY, STATE]
+[DATE]
+
+Respectfully submitted,
+
+_________________________
+[ATTORNEY NAME]
+[BAR NUMBER]
+[LAW FIRM NAME]
+[ADDRESS]
+[PHONE]
+[EMAIL]
+Attorney for Defendants"
